@@ -1,0 +1,1 @@
+### Calcula velocidade do saque
